@@ -1,0 +1,263 @@
+.kgv105 .pageintro {
+  margin-bottom: 8px;
+}
+.kg-summary {
+  height: 42px;
+  margin-bottom: 10px;
+  padding: 0 14px;
+  border: 1px solid #dce7f3;
+  border-radius: 11px;
+  background: linear-gradient(90deg, #ffffffdc, #f1f7ffdc);
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 8px 22px #4467890b;
+}
+.kg-summary span {
+  font-size: 8px;
+  color: #718298;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.kg-summary b {
+  font-size: 12px;
+  color: #21354e;
+}
+.kg-summary .healthy {
+  margin-left: auto;
+  color: #11865e;
+  font-weight: 700;
+}
+.kg-summary .healthy svg {
+  width: 14px;
+}
+.kgv105 .graphlayout {
+  grid-template-columns: minmax(0, 1fr) 286px;
+  min-height: 660px;
+}
+.kgv105 .graphmain {
+  min-width: 0;
+  background: radial-gradient(
+    circle at 50% 42%,
+    #fff 0,
+    #f5f9fe 52%,
+    #edf4fb 100%
+  );
+}
+.kgv105 .graphtoolbar {
+  height: 62px;
+  padding: 0 15px;
+}
+.kgv105 .graphsearch {
+  width: 230px;
+}
+.kgv105 .graphsearch input {
+  font-size: 8px;
+}
+.kgv105 .graphtoolbar > div:last-child button {
+  padding: 6px 9px;
+}
+.kg-layer-labels {
+  position: absolute;
+  left: 13px;
+  top: 78px;
+  bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1;
+  pointer-events: none;
+}
+.kg-layer-labels span {
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #eaf1f9;
+  color: #8aa0b9;
+  font-size: 6px;
+  letter-spacing: 0.6px;
+}
+.kgv105 .graphcanvas {
+  height: 545px;
+  position: relative;
+  z-index: 2;
+}
+.kgv105 .graphedge path {
+  fill: none;
+  stroke-width: 1.55;
+  transition:
+    opacity 0.2s,
+    stroke-width 0.2s;
+}
+.kgv105 .graphedge.active path {
+  stroke-width: 2.35;
+  opacity: 1;
+}
+.kgv105 .graphedge.muted path {
+  opacity: 0.28;
+}
+.kgv105 .graphedgelabel {
+  font-size: 7px;
+  font-weight: 750;
+  text-anchor: middle;
+  fill: #62758d;
+  paint-order: stroke;
+  stroke: #f7fbff;
+  stroke-width: 5px;
+  stroke-linejoin: round;
+}
+.kgv105 .graphedge.muted .graphedgelabel {
+  opacity: 0.48;
+}
+.kgv105 .flowdot {
+  fill: #fff;
+  stroke: #1677ff;
+  stroke-width: 2;
+  filter: drop-shadow(0 0 4px #1677ff);
+}
+.kgv105 .graphnode {
+  transition: opacity 0.2s;
+}
+.kgv105 .graphnode.muted {
+  opacity: 0.42;
+}
+.kgv105 .graphnode:hover {
+  opacity: 1;
+}
+.kgv105 .graphnode > circle:first-child {
+  stroke: #fff;
+  stroke-width: 3;
+  filter: drop-shadow(0 7px 11px #294b7135);
+}
+.kgv105 .graphnode.selected > circle:first-child {
+  stroke-width: 4;
+}
+.kgv105 .graphnode text {
+  font-size: 9px;
+}
+.kgv105 .graphnode .nodelabel {
+  font-size: 9px;
+  fill: #263b53;
+}
+.kgv105 .graphnode .nodesub {
+  font-size: 6px;
+  font-weight: 500;
+  fill: #8b9bad;
+}
+.kgv105 .graphlegend {
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 9px;
+  gap: 13px;
+  white-space: nowrap;
+}
+.kgv105 .graphlegend span {
+  font-size: 7px;
+}
+.kgv105 .graphside > .card {
+  padding: 16px;
+}
+.kgv105 .graphdetail h2 {
+  font-size: 16px;
+}
+.kgv105 .graphdetail > p {
+  min-height: 62px;
+}
+.kg-relations > b {
+  display: block;
+  font-size: 9px;
+  margin: 12px 0 6px;
+}
+.kgv105 .kg-relations > button {
+  grid-template-columns: 7px 1fr 14px;
+  padding: 8px;
+}
+.kgv105 .kg-relations > button span {
+  min-width: 0;
+}
+.kgv105 .kg-relations > button small,
+.kgv105 .kg-relations > button b {
+  display: block;
+}
+.kgv105 .kg-relations > button small {
+  font-size: 6px;
+  color: #8b9bad;
+  margin-bottom: 2px;
+}
+.kgv105 .kg-relations > button b {
+  font-size: 8px;
+  color: #40546d;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.kgv105 .graphinsight p {
+  min-height: 66px;
+}
+.kg-no-result {
+  height: 530px;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 8px;
+  color: #8a9aaf;
+}
+.kg-no-result svg {
+  width: 34px;
+  height: 34px;
+  color: #a9b9ca;
+}
+.kg-no-result b {
+  font-size: 10px;
+}
+.kg-no-result button {
+  border: 0;
+  background: #e7f2ff;
+  color: #1677ff;
+  border-radius: 7px;
+  padding: 7px 12px;
+  font-size: 8px;
+}
+@media (max-width: 1180px) {
+  .kgv105 .graphlayout {
+    grid-template-columns: minmax(0, 1fr) 238px;
+  }
+  .kgv105 .graphsearch {
+    width: 190px;
+  }
+  .kgv105 .graphtoolbar > div:last-child button {
+    padding: 5px 6px;
+  }
+  .kg-summary {
+    gap: 14px;
+  }
+}
+@media (max-width: 980px) {
+  .kgv105 .graphlayout {
+    grid-template-columns: 1fr;
+  }
+  .kgv105 .graphside {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .kgv105 .graphcanvas {
+    height: 500px;
+  }
+  .kgv105 .graphtoolbar {
+    height: auto;
+    min-height: 62px;
+    gap: 8px;
+    flex-wrap: wrap;
+    padding: 10px 14px;
+  }
+  .kgv105 .graphtoolbar > div:last-child {
+    flex-wrap: wrap;
+  }
+  .kg-layer-labels {
+    top: 104px;
+  }
+  .kg-summary span:nth-child(2),
+  .kg-summary span:nth-child(3) {
+    display: none;
+  }
+}
